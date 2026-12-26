@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Arjun Komath&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 595, Total Commits  (last year) : 1835, Total PRs: 1075, Total Issues: 37, Contributed to (last year): 19</desc>
+        <desc id="descId">Total Stars Earned: 594, Total Commits  (last year) : 1837, Total PRs: 1075, Total Issues: 37, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 17.902264609125652;
+        stroke-dashoffset: 17.92635089606293;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >595</text>
+      >594</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
